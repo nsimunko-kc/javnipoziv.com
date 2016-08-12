@@ -1,0 +1,18 @@
+
+#new-user-table label {
+    cursor: pointer;
+}
+
+#edit-user-table label {
+    cursor: pointer;
+}
+
+a {
+	text-decoration: none;
+	color: black;
+	font-weight: bold;
+	display: block;
+}
+.marker-item:hover > a {
+	color:white;
+}

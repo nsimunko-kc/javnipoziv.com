@@ -1,0 +1,250 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#body-wrapper {
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	font-family: 'Droid Sans', sans-serif;
+}
+
+#navbar {
+	margin: 0;
+	padding: 0;
+	width: 100%;
+	background-color: #3F51B5;
+	color: white;
+	height: 40px;
+	position: fixed;
+	z-index: 400;
+	left: 0;
+	top: 0; 
+	box-shadow: 0 2px 8px #383838;
+}
+#navbar a {
+    font-weight: normal !important;
+}
+
+#shadow-box {
+	z-index: 500;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: none;
+	background-color: rgba(0, 0, 0, 0.2);
+}
+
+#nav-frame {
+	width: 1200px;
+	margin: 0 auto;
+	height: 100%;
+}
+
+#nav-btns-left {
+	float: left;
+	height: 100%;
+}
+
+#nav-btns-right {
+	float: right;
+	height: 100%;
+}
+
+.nav-list {
+	list-style: none;
+	display: inline;
+	font-weight: bold;
+}
+.nav-list > li {
+	height: 40px;
+}
+#nav-list-left > li {
+	float: left;
+}
+#nav-list-right > li {
+	float: right;
+}
+#nav-list-left > li > a {
+	qborder-left: 1px solid #9FA8DA;
+}
+#nav-list-right > li > a {
+	qborder-right: 1px solid #9FA8DA;
+}
+
+.nav-link {
+	display: block;
+	height: 30px;
+	width: 150px;
+	padding-top: 10px;
+	text-align: center;
+	text-decoration: none;
+	color: white;
+	
+}
+.nav-link:hover {
+	background-color: #303F9F;
+}
+
+#title-box {
+    z-index: 100;
+	position: fixed;
+	width: 100%;
+	top: 30px;
+	left: 0;
+	height: 50px;
+	margin: 0;
+	padding-top: 20px;
+    background-color: #FFFFFF;
+}
+	#title-box div {
+		width: 1200px;
+		margin: 0 auto;
+		height: 100%;
+		font-size: 24pt;
+	}
+
+#filter-wrapper {
+    z-index: 100;
+    position: fixed;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    height: 38px;
+    background-color: #FFFFFF;
+}
+    #filter-box {
+        width: 1200px;
+        margin: 0 auto;
+    }
+    #filter-box select {
+        margin-right: 2px;
+    }
+
+#marker-wrapper {
+    z-index: 100;
+    position: fixed;
+    top: 120px;
+    left: 0;
+    width: 100%;
+    height: 38px;
+    background-color: #FFFFFF;
+}
+#marker-box {
+    width: 1200px;
+    margin: 0 auto;
+    height: 40px;
+}
+#marker-list {
+    list-style: none;
+    display: inline;
+}
+li.marker-item {
+    float: left;
+    color: black;
+    background-color: #FFFFFF;
+    border: 1px solid black;
+    font-weight: bold;
+    font-size: 11pt;
+    height: 25px;
+    width: 130px;
+    text-align: center;
+    padding-top: 5px;
+    margin-right: 5px;
+}
+li.marker-item:hover {
+    color: #FFFFFF;
+    background-color: #303F9F;
+    cursor: pointer;
+}
+li.active {
+    background-color: #3F51B5;
+    color: white;
+}
+
+#marker-list li button {
+    float: right;
+    border: 1px solid black;
+    color: black;
+    background-color: #FFFFFF;
+    font-weight: bold;
+    height: 30px;
+    width: 110px;
+    font-size: 11pt;
+}
+#marker-list li button:hover {
+    color: #FFFFFF;
+    background-color: #303F9F;
+}
+#marker-list li input[type=search] {
+    float: right;
+    margin-right: 5px;
+    border: 1px solid black;
+    padding: 2px;
+    height: 30px;
+    font-size: 11pt;
+}
+
+#table-wrapper {
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin-top: 158px;
+    margin-bottom: 50px;
+    padding: 0;
+}
+#table-box {
+    width: 1200px;
+    margin: 0 auto;
+    border: 1px solid black;
+    overflow-x: hidden;
+}
+
+select {
+    border: 1px solid black;
+    padding: 2px;
+}
+
+.popup-box-wrapper {
+    z-index: 600;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+.popup-box {
+    z-index: 600;
+    display: none;
+    margin: 30px auto 0;
+    width: 900px;
+    background-color: #FFFFFF;
+    box-shadow: 2px 2px 8px #4e4e4e;
+}
+.popup-title {
+    width: 100%;
+    border-bottom: 1px solid #bbbbbb;
+    margin-top: 50px;
+}
+.popup-title h3:first-child {
+    width: 100%;
+    text-align: center;
+    color: #4e4e4e;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#expired-wrapper {
+    width: 100%;
+    margin-top: 100px;
+}
+#expired-box {
+    width: 1200px;
+    margin: 0 auto;
+}
+#expired-box strong {
+    font-weight: bold;
+}

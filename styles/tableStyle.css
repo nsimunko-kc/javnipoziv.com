@@ -1,0 +1,254 @@
+
+body {
+    margin: 0 auto;
+    padding: 0;
+}
+
+table.table-style {
+    border: 0;
+    padding: 0;
+    border-collapse: collapse;
+    font-size: 11pt;
+    table-layout: fixed;
+    margin: 50px 0 0px;
+}
+
+table.table-style thead {
+    position: fixed;
+    z-index: 100;
+    top: 158px;
+    border-top: 1px solid black;
+}
+
+table.table-style tbody td {
+    padding: 5px 0 20px 5px;
+    line-height: 18px;
+    border-top: 1px solid #E0E0E0;
+}
+
+table.table-style tbody tr:nth-child(2n) {
+    background-color: #e8e8e8;
+}
+
+table.table-style tbody tr:hover {
+    background-color: #d1d1d1;
+}
+
+.table-style th {
+    text-transform: none;
+    font-weight: bold;
+}
+
+.table-style th, .table-style td {
+    padding: 6px 0 6px 5px;
+    font-size: 11pt;
+    overflow: hidden;
+}
+
+.table-style td:first-child, .table-style th:first-child {
+    text-align: left;
+}
+
+td.col-border {
+    border-right: 1px solid #EEEEEE;
+}
+
+table.table-style td button {
+    border: 1px solid black;
+    color: black;
+    background-color: #FFFFFF;
+    font-weight: bold;
+    padding: 5px;
+}
+table.table-style td button:hover {
+    color: #FFFFFF;
+    background-color: #303F9F;
+}
+
+.header-element {
+    height: 40px;
+    color: #FFFFFF;
+    background-color: #3F51B5;
+    float: left;
+    padding-top: 5px;
+    padding-left: 5px;
+    cursor: pointer;
+    display: inline;
+}
+    .header-element:hover {
+        background-color: #303F9F;
+    }
+
+/* ŠIRINE SVAKOG STUPCA RUČNO DEFINIRANE */
+.col-border {
+    border-right: 1px solid #EEEEEE;
+}
+
+.col-ustanova {
+    width: 220px;
+}
+.col-cilj-putovanja {
+    width: 195px;
+}
+    .col-cilj-putovanja a {
+        text-decoration: underline;
+        color: black;
+    }
+
+.col-redni-broj {
+    width: 55px;
+}
+.col-broj-ponude {
+    width: 100px;
+}
+.col-broj-dana {
+    width: 50px;
+}
+.col-broj-ucenika {
+    width: 60px;
+}
+.col-tip {
+    width: 190px;
+}
+.col-vrijedi-do {
+    width: 83px;
+}
+.col-marker {
+    width:  140px;
+}
+.col-edit {
+    width: 48px;
+}
+
+/* TABLICA ZA UNOS NOVE PONUDE */
+.popup-table {
+    border-collapse: collapse;
+    width: 95%;
+    margin: 0 auto;
+}
+.popup-table td {
+    padding: 5px;
+}
+.popup-table input[type=text], .popup-table input[type=password], .popup-table input[type=date] {
+    width: 400px;
+    padding: 5px;
+    font-size: 12pt;
+    border: 1px solid #4e4e4e;
+}
+
+.popup-table input[type=button] {
+    border: 1px solid #000000;
+    background-color: #FFFFFF;
+    color: black;
+    font-size: 12pt;
+    font-weight: bold;
+    padding: 3px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    width: 80px;
+    height: 30px;
+}
+
+.popup-table input[type=button]:hover {
+    background-color: #303F9F;
+    color: white;
+}
+.popup-table input[type=button] {
+    margin-right: 10px;
+    cursor: pointer;
+}
+.popup-table select {
+    width: 410px;
+    padding: 5px;
+    font-size: 12pt;
+}
+
+#upper-close-btn {
+    position: relative;
+    float: right;
+    width: 20px;
+    text-align: center;
+    top: -20px;
+    right: 4px;
+    cursor: pointer;
+    color: #000000;
+    background-color: #FFFFFF;
+}
+#upper-close-btn:hover {
+    color: white;
+    background-color: #303F9F;
+}
+#lower-close-btn {
+    border: 1px solid #000000;
+    width: 80px;
+    height: 23px;
+    background-color: #FFFFFF;
+    color: #000000;
+    font-weight: bold;
+    text-align: center;
+    float: right;
+    font-size: 12pt;
+    padding-top: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+#lower-close-btn:hover {
+    background-color: #303F9F;
+    color: #FFFFFF;
+}
+/* END TABLICE ZA UNOS NOVE PONUDE */
+
+
+/* TABLICA KORISNIKA */
+.col-id {
+    width: 38px;
+}
+.col-korisnicko-ime {
+    width: 310px;
+}
+.col-naziv-ustanove {
+    width: 310px;
+}
+.col-email {
+    width: 320px;
+}
+.col-telefon {
+    width: 10px;
+}
+.col-vrijedi-do {
+
+}
+.col-admin {
+    width: 50px;
+}
+
+#userDataTable {
+    border-collapse: collapse;
+    width: 600px; border: 1px solid #000000;
+}
+#userDataTable td {
+    padding: 10px;
+}
+#userDataTable input[type=password] {
+    padding: 5px;
+    border: 1px solid #000000;
+    width: 97%;
+}
+#userDataTable input[type=text] {
+    padding: 5px;
+    border: 1px solid #000000;
+    width: 97%;
+}
+#userDataTable input[type=submit] {
+    color: #000000;
+    background-color: white;
+    font-size: 11pt;
+    font-weight: bold;
+    padding: 5px;
+    border: 1px solid #000000;
+}
+#userDataTable input[type=submit]:hover {
+    background-color: #303F9F;
+    color: white;
+}
+/* END TABLICE KORISNIKA */

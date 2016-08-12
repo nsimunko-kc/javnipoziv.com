@@ -1,0 +1,49 @@
+
+#login-form-wrapper {
+    width: 250px;
+    border: 1px solid black;
+    padding: 20px;
+    margin: 50px auto 0;
+}
+
+#form-title {
+    margin-bottom: 20px;
+}
+.input-title {
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.input-wrapper input {
+    padding: 5px;
+    border: 1px solid black;
+    width: 235px;
+}
+
+#button-wrapper input {
+    border: 1px solid black;
+    color: black;
+    background-color: #FFFFFF;
+    padding: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+#button-wrapper input:hover {
+    background-color: #303F9F;
+    color: #FFFFFF;
+}
+
+#login-form a, #login-form a:visited {
+	color: black;
+}
+#login-form a:hover {
+	color: #303F9F;
+}
+
+#forgot-pass-info {
+	margin-top: 10px;
+	display: none;
+}
+#forgot-pass-info p {
+	line-height: 130%;
+}
